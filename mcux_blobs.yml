@@ -8524,3 +8524,33 @@ blobs:
     repo-path: port/pal/mcux/bluetooth/controller/k32w061/ot_rcp_ble_hci_bb_bm_single_uart.bin
     revision: main
     description: ethermind prebuilt ot_rcp_ble_hci_bb_bm_single_uart.bin
+  - path: middleware/wireless/ethermind/port/pal/mcux/bluetooth/a2dp_pl_media_16KHz.h
+    sha256: be00a922a00d70fd5b76df50e1b53139365ab97479ee6ac499b8095e48186def
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    repo-path: port/pal/mcux/bluetooth/a2dp_pl_media_16KHz.h
+    revision: main
+    description: ethermind prebuilt a2dp_pl_media_16KHz.h
+  - path: middleware/wireless/ethermind/port/pal/mcux/bluetooth/a2dp_pl_media_48KHz.h
+    sha256: ed898222b8dc17e2024564c706aaaf887d24d43e56fef26851f08d2dea75e737
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    repo-path: port/pal/mcux/bluetooth/a2dp_pl_media_48KHz.h
+    revision: main
+    description: ethermind prebuilt a2dp_pl_media_48KHz.h
+  - path: middleware/wireless/ethermind/bluetooth/export/vendor/vendor_specific_commands.h
+    sha256: 6c75b082084e8de847b890eaef71f26a229569c75a6d1232571504c6c8f3dc14
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    repo-path: bluetooth/export/vendor/vendor_specific_commands.h
+    revision: main
+    description: ethermind prebuilt vendor_specific_commands.h
