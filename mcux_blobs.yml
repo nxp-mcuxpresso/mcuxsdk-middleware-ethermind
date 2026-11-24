@@ -8530,7 +8530,7 @@ blobs:
     version: 1.0
     license-path: ../COPYING-BSD-3
     fetcher: git
-    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-binaries
     repo-path: port/pal/mcux/bluetooth/a2dp_pl_media_16KHz.h
     revision: main
     description: ethermind prebuilt a2dp_pl_media_16KHz.h
@@ -8540,7 +8540,7 @@ blobs:
     version: 1.0
     license-path: ../COPYING-BSD-3
     fetcher: git
-    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-binaries
     repo-path: port/pal/mcux/bluetooth/a2dp_pl_media_48KHz.h
     revision: main
     description: ethermind prebuilt a2dp_pl_media_48KHz.h
@@ -8550,7 +8550,7 @@ blobs:
     version: 1.0
     license-path: ../COPYING-BSD-3
     fetcher: git
-    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-blobs
+    url: https://github.com/nxp-mcuxpresso/mcuxsdk-wireless-ethermind-binaries
     repo-path: bluetooth/export/vendor/vendor_specific_commands.h
     revision: main
     description: ethermind prebuilt vendor_specific_commands.h
